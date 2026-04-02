@@ -1,0 +1,1 @@
+SELECT * FROM don_aparato_bd.clientes;
